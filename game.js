@@ -89,6 +89,9 @@ function resetGame() {
   gameOver = false;
   player = makeTank(WIDTH / 2 - 17, HEIGHT - 58, "#70d68a");
   buildMap();
+  overlay.querySelector("h1").textContent = "坦克大戰";
+  overlay.querySelector("p").textContent = "守住戰線，擊毀來襲坦克並撐過更高波次。";
+  startButton.textContent = "開始任務";
   overlay.classList.add("is-hidden");
   updateHud();
 }
@@ -171,9 +174,9 @@ function damagePlayer() {
   if (lives <= 0) {
     running = false;
     gameOver = true;
-    overlay.querySelector("h1").textContent = "Game Over";
-    overlay.querySelector("p").textContent = `Final score: ${score}. Press Start Mission to try again.`;
-    startButton.textContent = "Restart";
+    overlay.querySelector("h1").textContent = "任務失敗";
+    overlay.querySelector("p").textContent = `最終分數：${score}。整備完成後再出擊。`;
+    startButton.textContent = "重新開始";
     overlay.classList.remove("is-hidden");
   }
 }

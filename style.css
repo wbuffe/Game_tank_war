@@ -157,6 +157,8 @@ canvas {
 .fire {
   border-radius: 8px;
   min-height: 48px;
+  user-select: none;
+  touch-action: none;
 }
 
 .pad button:nth-child(1) {

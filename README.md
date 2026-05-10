@@ -1,19 +1,19 @@
-# Tank War
+# 坦克大戰 HTML5
 
-A single-page HTML5 canvas tank battle game. Move, shoot, break walls, survive waves, and chase a high score.
+單頁 HTML5 Canvas 坦克大戰遊戲。可移動、射擊、破壞牆面、抵擋敵軍波次並挑戰高分。
 
-## Play
+## 遊玩方式
 
-Open `index.html` in a browser.
+用瀏覽器開啟 `index.html`。
 
-Controls:
+操作：
 
-- Move: Arrow keys or WASD
-- Fire: Space
-- Touch screens: use the on-screen pad and fire button
+- 移動：方向鍵或 WASD
+- 射擊：空白鍵
+- 觸控螢幕：使用畫面上的方向鍵與開火鍵
 
-## Files
+## 檔案
 
-- `index.html` - page structure
-- `style.css` - responsive layout and controls
-- `game.js` - game loop, collisions, enemy AI, bullets, scoring, and waves
+- `index.html` - HTML5 頁面結構
+- `style.css` - 響應式版面與觸控按鈕
+- `game.js` - 遊戲迴圈、碰撞、敵人 AI、子彈、分數與波次

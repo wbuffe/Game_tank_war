@@ -1,49 +1,50 @@
 <!doctype html>
-<html lang="en">
+<html lang="zh-Hant">
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Tank War</title>
+    <meta name="description" content="HTML5 Canvas 坦克大戰遊戲">
+    <title>坦克大戰 HTML5</title>
     <link rel="stylesheet" href="style.css">
   </head>
   <body>
     <main class="shell">
-      <section class="hud" aria-label="Game status">
+      <section class="hud" aria-label="遊戲狀態">
         <div>
-          <span class="label">Score</span>
+          <span class="label">分數</span>
           <strong id="score">0</strong>
         </div>
         <div>
-          <span class="label">Wave</span>
+          <span class="label">波次</span>
           <strong id="wave">1</strong>
         </div>
         <div>
-          <span class="label">Lives</span>
+          <span class="label">生命</span>
           <strong id="lives">3</strong>
         </div>
         <div>
-          <span class="label">Enemies</span>
+          <span class="label">敵軍</span>
           <strong id="enemies">0</strong>
         </div>
       </section>
 
-      <section class="stage" aria-label="Tank War game">
+      <section class="stage" aria-label="坦克大戰遊戲">
         <canvas id="game" width="960" height="640"></canvas>
         <div class="overlay" id="overlay">
-          <h1>Tank War</h1>
-          <p>Arrow keys or WASD to move. Space to fire. Destroy the enemy tanks before they break through.</p>
-          <button id="startButton" type="button">Start Mission</button>
+          <h1>坦克大戰</h1>
+          <p>守住戰線，擊毀來襲坦克並撐過更高波次。</p>
+          <button id="startButton" type="button">開始任務</button>
         </div>
       </section>
 
-      <section class="controls" aria-label="Touch controls">
+      <section class="controls" aria-label="觸控操作">
         <div class="pad">
-          <button data-key="ArrowUp" aria-label="Move up">Up</button>
-          <button data-key="ArrowLeft" aria-label="Move left">Left</button>
-          <button data-key="ArrowDown" aria-label="Move down">Down</button>
-          <button data-key="ArrowRight" aria-label="Move right">Right</button>
+          <button data-key="ArrowUp" aria-label="向上">▲</button>
+          <button data-key="ArrowLeft" aria-label="向左">◀</button>
+          <button data-key="ArrowDown" aria-label="向下">▼</button>
+          <button data-key="ArrowRight" aria-label="向右">▶</button>
         </div>
-        <button class="fire" data-key=" " aria-label="Fire">Fire</button>
+        <button class="fire" data-key=" " aria-label="開火">開火</button>
       </section>
     </main>
 
